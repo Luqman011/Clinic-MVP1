@@ -1,0 +1,42 @@
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #263238;
+}
+
+/* Main application container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Welcome card */
+.welcome-card {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.welcome-card h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #1e40af;
+}
+
+.welcome-card p {
+  font-size: 16px;
+  color: #64748b;
+}

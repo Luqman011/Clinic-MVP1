@@ -1,0 +1,133 @@
+/* Main page */
+.offices-container {
+    padding: 30px;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Page heading */
+.offices-header {
+    margin-bottom: 25px;
+}
+
+.offices-header h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.offices-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Search section */
+.offices-search {
+    margin-bottom: 20px;
+}
+
+.offices-search input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.offices-search input:focus {
+    border-color: #2563eb;
+}
+
+/* Table container */
+.offices-table-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    overflow-x: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Table */
+.offices-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.offices-table th {
+    background-color: #f1f5f9;
+    color: #475569;
+    padding: 15px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.offices-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
+
+.offices-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Action buttons */
+.office-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.update-btn,
+.delete-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.update-btn {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.update-btn:hover {
+    background-color: #bfdbfe;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+/* Empty state */
+.offices-empty {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .offices-container {
+        padding: 15px;
+    }
+
+    .offices-header h1 {
+        font-size: 23px;
+    }
+
+    .offices-table-container {
+        padding: 10px;
+    }
+}

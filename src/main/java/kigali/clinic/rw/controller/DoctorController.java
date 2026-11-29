@@ -16,6 +16,7 @@ import kigali.clinic.rw.service.DoctorService;
 
 @RestController
 @RequestMapping("/api/doctor")
+@CrossOrigin("*")
 public class DoctorController {
 
     @Autowired
@@ -45,8 +46,7 @@ private AppointmentService appointmentService;
     public ResponseEntity<List<Doctor>> findDoctorsBySpecialization(
         @RequestParam String name) {
 
-    List<Doctor> doctors =
-            doctorService.findDoctorsBySpecialization(name);
+    List<Doctor> doctors = doctorService.findDoctorsBySpecialization(name);
 
     return ResponseEntity.ok(doctors);
 }
@@ -73,9 +73,7 @@ public ResponseEntity<List<Doctor>> findDoctorsWithoutOffice() {
             return ResponseEntity.ok(doctor.get());
         }
 
-        return ResponseEntity
-                .status(HttpStatus.NOT_FOUND)
-                .body("Doctor not found with id: " + id);
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body("Doctor not found with id: " + id);
     }
 
     @PutMapping("/{doctorId}/specializations/{specializationId}")
@@ -138,4 +136,12 @@ public ResponseEntity<List<Doctor>> findDoctorsWithoutOffice() {
     return ResponseEntity.ok(workload);
 }
 
+
+    @DeleteMapping("/{doctorId}")
+    public ResponseEntity<String> deleteDoctor(@PathVariable UUID doctorId) {
+
+    String message = doctorService.deleteDoctor(doctorId);
+
+    return ResponseEntity.ok(message);
+}
 }

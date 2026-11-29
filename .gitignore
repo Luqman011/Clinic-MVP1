@@ -31,3 +31,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+# Node.js dependencies
+node_modules/
+
+# React build output
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# macOS files
+.DS_Store

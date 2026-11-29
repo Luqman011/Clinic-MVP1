@@ -49,6 +49,16 @@ public class DoctorService {
         return "Office not found with office number: " + officeNumber;
     }
 }
+
+public String deleteDoctor(UUID doctorId) {
+
+    Doctor doctor = doctorRepository.findById(doctorId).orElseThrow(() -> new RuntimeException("Doctor not found"));
+
+    doctorRepository.delete(doctor);
+
+    return "Doctor deleted successfully";
+}
+
 public Optional<Doctor> getDoctorById(UUID id) {
     return doctorRepository.findById(id);
 }
